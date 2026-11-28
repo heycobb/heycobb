@@ -1,10 +1,21 @@
-- 👋 Hi, I’m @heycobb
-- 👀 I’m interested in anti-moneylaudering, crypto, fintechs, Apple, music of all kinds, climate change, pay equity, and human rights.
-- 🌱 I’m currently learning SQL on Snowflake.
-- 💞️ I’m looking to collaborate on learning new skills to work with data in relation to AML/BSA.
-- 📫 How to reach me.. find me on twitter @heycobb. 
+## Hi, I'm Brian
 
-<!---
-heycobb/heycobb is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I run [Snowlight Labs](https://snowlightlabs.com), where I make apps for Mac, iPhone and iPad.
+Before that, and alongside it, I've worked on anti-money laundering (AML/BSA) and fintech,
+with a focus on data and SQL.
+
+### Apps
+
+- **[Lykta](https://lykta.xyz)**: a menu bar app for turning off or dimming the glowing logo
+  on the back of a Mac's display.
+- **[Arkenal](https://arkenal.xyz)**: a file manager for your NAS on iPhone, iPad and Mac.
+  Coming soon to the App Store.
+
+### Interests
+
+Financial crime and compliance, fintech, Apple platforms, climate, pay equity, human rights,
+and music of all kinds.
+
+### Contact
+
+hello@snowlightlabs.com · [snowlightlabs.com](https://snowlightlabs.com)
