@@ -6,8 +6,8 @@ with a focus on data and SQL.
 
 ### Apps
 
-- **[Lykta](https://lykta.xyz)**: a menu bar app for turning off or dimming the glowing logo
-  on the back of a Mac's display.
+- **[Lunvenel](https://lunvenel.xyz)**: a free menu bar app for turning off, dimming, or
+  breathing the glowing logo on the back of a Mac's display.
 - **[Arkenal](https://arkenal.xyz)**: a file manager for your NAS on iPhone, iPad and Mac.
   Coming soon to the App Store.
 
